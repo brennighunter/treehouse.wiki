@@ -28,7 +28,7 @@ def members(some_dict, key_list):
       counts += 1
   return counts
 ```
-word.counts.py
+word_count.py
 
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
