@@ -18,12 +18,13 @@ Write a function named members that takes two arguments, a dictionary and a list
 ```python 
 some_dict = {'a': 1, 'b': 2, 'c': 3}
 key_list = ['a', 'b', 'd']
+
 def members(some_dict, key_list):
-    counts = 0
- for item in key_list:
-  if item in some_dict.keys():
-  counts += 1
- return counts
+  counts = 0
+  for item in key_list:
+    if item in some_dict.keys():
+      counts += 1
+  return counts
 ```
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
