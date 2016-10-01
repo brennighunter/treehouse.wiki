@@ -28,8 +28,22 @@ def members(some_dict, key_list):
       counts += 1
   return counts
 ```
-word_count.py
 
+```python word_count.py
+def word_count(sentence):
+    new_dict = {}
+    word_list = sentence.split()
+    count = 0
+
+    for original_word in word_list:
+        if original_word not in new_dict:
+            count = 0
+            for comparison_word in word_list:
+                if original_word == comparison_word:
+                    count += 1
+                    new_dict.update({original_word: count})
+    return new_dict
+```
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
