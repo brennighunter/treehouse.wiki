@@ -28,8 +28,8 @@ def members(some_dict, key_list):
       counts += 1
   return counts
 ```
-
-```python word_count.py
+word_count.py
+```python
 def word_count(sentence):
     new_dict = {}
     word_list = sentence.split()
