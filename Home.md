@@ -6,9 +6,9 @@ https://teamtreehouse.com/tracks/learn-flask
 ### python Basics 2h ###
 ### python Collection 3h ###
 * lists
-* slices
+* slices *
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
-* dict 
+* dict *
 Write a function named members that takes two arguments, a dictionary and a list of keys. Return a count of how many of the items in the list are also keys in the dictionary.
 
 some_dict = {'a': 1, 'b': 2, 'c': 3}
