@@ -1,5 +1,6 @@
 === python 3.4.0 collection ===
-shopping_list3.py
+
+https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
 
 mylist = [1, 2, 3, 1]
 
