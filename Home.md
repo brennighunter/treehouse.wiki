@@ -44,6 +44,13 @@ def word_count(sentence):
                     new_dict.update({original_word: count})
     return new_dict
 ```
+Unpacking a dictionary - Pulling multiple keys and their values of out of a dictionary to feed them to a function.
+
+>>> my_dict = {'name': 'Kenneth'}
+
+>>> "Hi, my name is {name}!".format(**my_dict)
+
+"Hi, my name is Kenneth!"
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
