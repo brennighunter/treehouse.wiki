@@ -2,19 +2,9 @@
 
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
 
-mylist = [1, 2, 3, 1]
-
-mylist.remove(1)
-
-remove est une fonction
-
-=== make-a-function-name-firstandlast4-that-accepts-an-iterable-and-returns-the-first-4-and-last-4-items-in-the-iterable ===
- 
- def first_4(iterable):
-   return iterable[0:4]
- 
- first_4([66, 333, 222, 1, 1234])
- 
+==== lists ====
+==== slices ====
+==== dict ====
 === tuto ===
 https://www.tutorialspoint.com/python/list_append.htm
 
