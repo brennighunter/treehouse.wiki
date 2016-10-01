@@ -5,7 +5,7 @@ https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown
 ## learn python 3.4.0 ##
 https://teamtreehouse.com/tracks/learn-python
 [exos de Gerard Swinnen : Apprendre Python] https://github.com/i-me/Python2014
-[exos de Gerard Swinnen : Apprendre Python] https://github.com/i-me/Python2014
+[exos de Gerard Swinnen : Apprendre Python 3.5] https://github.com/entwanne/apprendre_python_swinnen
 https://translate.google.fr/?hl=en#en/fr/odd%20number
 ## learn FLASK ##
 https://teamtreehouse.com/tracks/learn-flask
