@@ -1,4 +1,4 @@
-=== Premier essai avec python 3.4.0 collection ===
+=== python 3.4.0 collection ===
 shopping_list3.py
 
 mylist = [1, 2, 3, 1]
