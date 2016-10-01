@@ -1,7 +1,7 @@
 ## github wiki markdown ##
 https://guides.github.com/
 https://www.youtube.com/githubguides
-
+https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown
 ## learn python 3.4.0 ##
 https://teamtreehouse.com/tracks/learn-python
 https://translate.google.fr/?hl=en#en/fr/odd%20number
@@ -15,15 +15,16 @@ https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
 * dict 
 
 Write a function named members that takes two arguments, a dictionary and a list of keys. Return a count of how many of the items in the list are also keys in the dictionary.
-    `some_dict = {'a': 1, 'b': 2, 'c': 3}
-    key_list = ['a', 'b', 'd']
-    
-    def members(some_dict, key_list):
-      counts = 0
-      for item in key_list:
-        if item in some_dict.keys():
-          counts += 1
-      return counts`
+```python 
+some_dict = {'a': 1, 'b': 2, 'c': 3}
+key_list = ['a', 'b', 'd']
+def members(some_dict, key_list):
+counts = 0
+for item in key_list:
+if item in some_dict.keys():
+counts += 1
+return counts
+```
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
