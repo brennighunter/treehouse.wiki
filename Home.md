@@ -14,7 +14,7 @@ https://teamtreehouse.com/tracks/learn-flask
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
 3. **dict**
 
-counts.py
+**counts.py**
 
 Write a function named members that takes two arguments, a dictionary and a list of keys. Return a count of how many of the items in the list are also keys in the dictionary.
 ```python 
@@ -28,7 +28,7 @@ def members(some_dict, key_list):
       counts += 1
   return counts
 ```
-word_count.py
+**word_count.py**
 ```python
 def word_count(sentence):
     new_dict = {}
