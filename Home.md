@@ -1,11 +1,12 @@
 ## github wiki markdown ##
 https://guides.github.com/
+https://www.youtube.com/githubguides
 
 ## learn python 3.4.0 ##
 https://teamtreehouse.com/tracks/learn-python
+https://translate.google.fr/?hl=en#en/fr/odd%20number
 ## learn FLASK ##
 https://teamtreehouse.com/tracks/learn-flask
-
 ### python Basics 2h ###
 ### python Collection 3h ###
 * lists
