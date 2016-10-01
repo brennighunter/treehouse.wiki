@@ -8,7 +8,7 @@ mylist.remove(1)
 remove est une fonction
 
 === make-a-function-name-firstandlast4-that-accepts-an-iterable-and-returns-the-first-4-and-last-4-items-in-the-iterable ===
-
+ 
  def first_4(iterable):
    return iterable[0:4]
  
