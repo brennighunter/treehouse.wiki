@@ -6,4 +6,6 @@ mylist = [1, 2, 3, 1]
 mylist.remove(1)
 
 remove est une fonction
- 
+
+=== openclassroom ===
+https://openclassrooms.com/courses/creez-vos-applications-web-avec-flask/presentation-de-flask
