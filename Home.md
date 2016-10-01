@@ -9,10 +9,10 @@ https://translate.google.fr/?hl=en#en/fr/odd%20number
 https://teamtreehouse.com/tracks/learn-flask
 ### python Basics 2h ###
 ### python Collection 3h ###
-* lists
-* slices 
+1. lists
+2. slices 
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
-* dict 
+3. dict 
 
 Write a function named members that takes two arguments, a dictionary and a list of keys. Return a count of how many of the items in the list are also keys in the dictionary.
 ```python 
