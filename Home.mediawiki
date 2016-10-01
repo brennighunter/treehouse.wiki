@@ -1,8 +1,10 @@
+== learning python 3.4.0 ==
+https://teamtreehouse.com/tracks/learn-python
 == python 3.4.0 FLASK ==
 https://teamtreehouse.com/tracks/learn-flask
 
 === python Basics 2h ===
-=== python Collection ===
+=== python Collection 3h ===
 ==== lists ====
 ==== slices ====
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
