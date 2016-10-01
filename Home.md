@@ -1,3 +1,6 @@
+## github wiki markdown ##
+https://guides.github.com/
+
 ## learn python 3.4.0 ##
 https://teamtreehouse.com/tracks/learn-python
 ## learn FLASK ##
