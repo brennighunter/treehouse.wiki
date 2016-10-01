@@ -52,6 +52,14 @@ Unpacking a dictionary - Pulling multiple keys and their values of out of a dict
 
 "Hi, my name is Kenneth!"
 ```
+**string_factory.py**
+```python
+def string_factory(dicts, string):
+    strings = []
+    for items in dicts:
+        strings.append(string.format(**items))
+    return strings
+```
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
