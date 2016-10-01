@@ -60,6 +60,46 @@ def string_factory(dicts, string):
         strings.append(string.format(**items))
     return strings
 ```
+**teachers.py**
+```python
+# The dictionary will be something like:
+# {'Jason Seifer': ['Ruby Foundations', 'Ruby on Rails Forms', 'Technology Foundations'],
+#  'Kenneth Love': ['Python Basics', 'Python Collections']}
+#
+# Often, it's a good idea to hold onto a max_count variable.
+# Update it when you find a teacher with more classes than
+# the current count. Better hold onto the teacher name somewhere
+# too!
+#
+# Your code goes below here.
+
+def most_classes(teacherdict):
+  newdict = {}
+  for key, value in teacherdict.items():
+      newdict[ len(value) ] = key
+  return newdict[ max(newdict.keys()) ]
+
+def num_teachers(teacherdict):
+  return len(teacherdict)
+
+def stats(teachers):
+  num_classes = []
+  for name, value in teachers.items():
+    new_list = [name, len(value)]
+    num_classes.append(new_list)
+  return num_classes
+
+def courses(teachers):
+  total_courses = []
+  end_result = []
+  for key in teachers.items():
+    total_courses.append(teachers.values())
+  for courses_of_one_teacher in teachers.values():
+    for course in courses_of_one_teacher:
+      end_result.append(course)
+  return end_result
+```
+
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
