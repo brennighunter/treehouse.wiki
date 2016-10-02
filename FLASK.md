@@ -31,3 +31,10 @@ def index():
 app.run(debug=True, port=8000, host='0.0.0.0')
 ```
 http://localhost:8000   -----> Hello from Treehouse.
+
+# REBOOT#
+$cd myproject
+$ . venv/bin/activate
+$ python simple_app.py
+
+http://localhost:8000   -----> Hello from Treehous
