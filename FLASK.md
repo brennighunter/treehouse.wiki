@@ -12,4 +12,5 @@ $cd myproject
 $ virtualenv venv
 New python executable in venv/bin/python
 Installing setuptools, pip............done.
+$ . venv/bin/activate
 ```
