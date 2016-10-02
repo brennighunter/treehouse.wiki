@@ -14,10 +14,10 @@ https://teamtreehouse.com/tracks/learn-python
 https://teamtreehouse.com/tracks/learn-flask
 ### python Basics 2h ###
 ### python Collection 3h ###
-1. **lists**
-2. **slices**
+#####**lists**#####
+#####**slices#####
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
-3. **dict**
+#####**dict**#####
 
 **counts.py**
 
@@ -104,7 +104,7 @@ def courses(teachers):
       end_result.append(course)
   return end_result
 ```
-4. **Assignement**
+#####**Assignement**#####
 ### tuto ###
 https://www.tutorialspoint.com/python/list_append.htm
 ### openclassroom ###
