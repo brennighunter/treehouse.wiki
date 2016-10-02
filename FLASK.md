@@ -17,3 +17,17 @@ $ . venv/bin/activate
 And if you want to go back to the real world, use the following command:
 $ deactivate
 ```
+[1st step on FLASK] https://teamtreehouse.com/library/flask-basics/welcome-to-flask/first-steps
+```python
+$nano simpl_app.py
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def index():
+    return "Hello from Treehouse"
+
+app.run(debug=True, port=8000, host='0.0.0.0')
+```
+http://localhost:8000   -----> Hello from Treehouse.
