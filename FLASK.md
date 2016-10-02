@@ -8,7 +8,7 @@ $sudo apt-get install python3-pip
 ```bash
 $sudo apt-get install python-virtualenv
 $mkdir myproject
-$ cd myproject
+$cd myproject
 $ virtualenv venv
 New python executable in venv/bin/python
 Installing setuptools, pip............done.
