@@ -3,3 +3,8 @@
 ```bash
 $sudo apt-get install python3-pip
 ```
+# Install Flask#
+[install Flask] http://flask.pocoo.org/docs/0.11/installation/
+```bash
+$sudo apt-get install python3-pip
+```
