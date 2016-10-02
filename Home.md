@@ -15,7 +15,7 @@ https://teamtreehouse.com/tracks/learn-flask
 ### python Basics 2h ###
 ### python Collection 3h ###
 #####**lists**#####
-#####**slices#####
+#####**slices**#####
 https://docs.python.org/3.4/library/functions.html?highlight=slice#slice
 #####**dict**#####
 
