@@ -6,5 +6,10 @@ $sudo apt-get install python3-pip
 # Install Flask#
 [install Flask] http://flask.pocoo.org/docs/0.11/installation/
 ```bash
-sudo apt-get install python-virtualenv
+$sudo apt-get install python-virtualenv
+$mkdir myproject
+$ cd myproject
+$ virtualenv venv
+New python executable in venv/bin/python
+Installing setuptools, pip............done.
 ```
