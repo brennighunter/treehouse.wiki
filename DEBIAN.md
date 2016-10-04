@@ -1,4 +1,4 @@
-# Nvidia GF Gforce 610#
+# Nvidia GF GeFORCE 610#
 ```bash
   174  sudo dmidecode
   175  sudo lspci|grep VGA
