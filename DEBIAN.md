@@ -1,4 +1,4 @@
-# History #
+# Nvidia #
 ```bash
   174  sudo dmidecode
   175  sudo lspci|grep VGA
